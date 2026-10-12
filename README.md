@@ -1,96 +1,121 @@
 <h1 align="center">Mohamad Prawira Agung Dunggio</h1>
 
 <p align="center">
-  Software Engineer · Mobile · Backend · AI Engineering
+  <strong>Software Engineer</strong> · Mobile · Backend · AI Engineering
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/agungdunggio">LinkedIn</a>
-  ·
+  &nbsp;·&nbsp;
   <a href="mailto:agngdnggio@gmail.com">Email</a>
-  ·
+  &nbsp;·&nbsp;
   <a href="https://github.com/agungdunggio">GitHub</a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,ts,react,nextjs,python,fastapi,nodejs,postgres,docker,git&perline=11" />
 </p>
 
 ---
 
 ## About
 
-I'm a Software Engineer focused on building and maintaining production applications.
+Software Engineer focused on building production applications across mobile, web, backend, and AI-assisted development.
 
-Most of my recent work has been around **Flutter, React Native, TypeScript, backend APIs, and AI-assisted development**. I enjoy working across the stack — from understanding a requirement and designing the implementation to debugging production issues and shipping the final release.
+I currently work mainly with **Flutter, React Native, TypeScript, and backend APIs**, while exploring **agentic software development with Claude Code, MCP, and LLM APIs**.
 
-I've also been exploring **agentic development**, using tools such as Claude Code, MCP, and LLM APIs to improve how I build, test, and automate software.
-
-Currently based in Indonesia.
+I enjoy taking a feature from an unclear requirement to a working release — understanding the problem, designing the implementation, writing the code, debugging it, and shipping it.
 
 ---
 
-## What I Work With
+## Engineering
 
-**Languages**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`TypeScript` `JavaScript` `Dart` `Python` `Go` `PHP` `SQL`
+### Mobile
 
-**Mobile & Frontend**
+- Flutter
+- React Native
+- Dart / TypeScript
+- REST API integration
+- State management
+- Production debugging
+- App Store / Play Store releases
 
-`Flutter` `React Native` `React` `Next.js` `Astro` `Three.js`
+</td>
+<td width="50%" valign="top">
 
-**Backend**
+### Backend
 
-`FastAPI` `Node.js` `Express.js` `Laravel` `GoFiber` `REST API`
+- FastAPI
+- Node.js / Express
+- Laravel
+- GoFiber
+- PostgreSQL / MySQL
+- REST APIs
+- Docker
 
-**AI & Agentic Engineering**
+</td>
+</tr>
 
-`Claude Code` `Cursor` `Antigravity` `MCP` `LLM APIs` `AI Automation`
+<tr>
+<td width="50%" valign="top">
 
-**Data & Infrastructure**
+### AI & Agentic
 
-`PostgreSQL` `MySQL` `MongoDB` `Firebase` `Redis` `Docker` `Git`
+- Claude Code
+- MCP
+- LLM APIs
+- AI automation
+- n8n
+- AI-assisted development
+
+</td>
+<td width="50%" valign="top">
+
+### Other
+
+- Git / GitHub
+- Clean Architecture
+- CI/CD
+- GIS
+- CesiumJS
+- LSTM / ML
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Experience
-
-### Software Engineer — PT Timedoor
-
-Currently working across Flutter and React Native applications, including new product development and maintenance of existing production apps.
-
-- Worked on **7 production mobile applications**
-- Built **2 new Flutter applications**
-- Maintained **4 React Native applications** and **1 Flutter application**
-- Resolved **100+ user-reported bugs**
-- Worked with REST APIs, state management, debugging, and production issues
-- Participated in Google Play and Apple App Store releases
-- Applied Claude Code, MCP, AI agents, and automation to the development workflow
-
----
-
-## Selected Projects
+## What I've Built
 
 ### IBooKota
+**AI-powered WhatsApp room booking**
 
-**AI-powered WhatsApp room booking assistant**
+<p>
+<img src="https://skillicons.dev/icons?i=ts,postgres" height="32" />
+</p>
 
-`TypeScript` `n8n` `PostgreSQL` `MCP` `Google Calendar` `LLM APIs`
+WhatsApp → n8n → MCP → PostgreSQL → Google Calendar
 
-A training project built at Timedoor around an AI-assisted booking workflow.
-
-The system connects WhatsApp, n8n, MCP, PostgreSQL, and Google Calendar to handle room recommendations and booking workflows.
-
-I also worked on the MCP integration that allows the AI workflow to interact with database-backed information.
+An AI-assisted booking system capable of recommending rooms and handling booking workflows through WhatsApp.
 
 ---
 
-### 3D Flood Simulation of Gorontalo City
+### 3D Flood Simulation
 
-**AI/ML-powered 3D WebGIS**
+**AI/ML + 3D WebGIS**
 
-`Astro` `CesiumJS` `FastAPI` `Python` `LSTM` `BMKG API`
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi" height="32" />
+</p>
 
-My undergraduate thesis project focused on flood forecasting and spatial visualization.
+LSTM forecasting + FastAPI + CesiumJS
 
-The system combines an LSTM forecasting model with a FastAPI backend and a 3D WebGIS interface to expose and visualize flood predictions.
+My undergraduate thesis project combining machine learning and spatial computing to forecast and visualize flooding in Gorontalo.
 
 ---
 
@@ -98,49 +123,59 @@ The system combines an LSTM forecasting model with a FastAPI backend and a 3D We
 
 **Digital village public-service platform**
 
-`Flutter` `Laravel` `REST API` `Firebase` `Spatial Maps`
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,laravel,firebase" height="32" />
+</p>
 
-A mobile application developed as part of Bangkit Digital Gorontalo.
-
-The application provides digital access to village services while integrating a Laravel backend and REST APIs. The project was published to Google Play.
+A Flutter application connecting citizens with digital village services through REST APIs and a Laravel backend.
 
 ---
 
 ### Absata
 
-**Attendance & workforce application**
+**Attendance & workforce management**
 
-`Flutter` `REST API`
+<p>
+<img src="https://skillicons.dev/icons?i=flutter" height="32" />
+</p>
 
-A mobile application developed for DPR-RI administrative staff and expert members.
-
-The application covers attendance, payroll-related information, ticketing, LMS, and verification workflows.
-
-I worked as a Mobile Programmer and took a team lead role during the early mobile development phase.
+A Flutter application developed for DPR-RI administrative staff and expert members, covering attendance, payroll-related workflows, ticketing, LMS, and verification.
 
 ---
 
-## Engineering Interests
+## Production Experience
 
-I'm currently interested in:
+### PT Timedoor
 
-- Agentic software development
-- AI-powered developer tooling
-- Backend engineering
-- Distributed and API-driven systems
-- Mobile architecture
-- Developer automation
-- GIS and spatial computing
+**Mobile Developer · 2026 — Present**
 
-I care more about **building useful systems and understanding how they work** than collecting technologies.
+- Worked across **7 production mobile applications**
+- Built **2 new Flutter applications**
+- Maintained **4 React Native** applications and **1 Flutter** application
+- Resolved **100+ user-reported bugs**
+- Integrated REST APIs and worked across application logic and state management
+- Participated in Google Play and Apple App Store releases
+- Used Claude Code, MCP, AI agents, and automation throughout development
 
 ---
 
-## GitHub
+## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=agungdunggio&show_icons=true&hide_border=true&theme=transparent" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agungdunggio&hide_border=true&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=agungdunggio&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="170" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=agungdunggio&hide_border=true&theme=transparent" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=agungdunggio&theme=github-compact&hide_border=true" />
+</p>
+
+---
+
+## Contribution
+
+<p align="center">
+  <img src="https://github.com/agungdunggio/agungdunggio/blob/output/github-contribution-grid-snake.svg" />
 </p>
 
 ---
