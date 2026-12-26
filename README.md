@@ -7,7 +7,7 @@
 
 <p align="center">
   <img src="assets/scene.svg" width="59%" alt="ASCII art: Agung Dunggio on a mountain at sunrise, above the clouds">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/info-dark.svg"><img src="assets/info-light.svg" width="39%" alt="Software Engineer, Mobile Developer at PT Timedoor, Gorontalo. Flutter, React Native, Swift, Next.js, FastAPI, Node.js, Laravel, PostgreSQL, AI agent tooling"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/info-dark.svg"><img src="assets/info-light.svg" width="39%" alt="Software Engineer, IT Developer at PT GDSK, Gorontalo. Flutter, React Native, Swift, Next.js, FastAPI, Node.js, Laravel, PostgreSQL, AI agent tooling"></picture>
 </p>
 
 <p align="center">
@@ -28,5 +28,5 @@
 ### `$ git log --career`
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg"><img src="assets/career-light.svg" width="600" alt="Mobile Developer at PT Timedoor since April 2026; Mobile Programmer at Bangkit Digital Gorontalo, 2025 to 2026; Mobile Programmer at MDRR DPR-RI, 2024"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/career-dark.svg"><img src="assets/career-light.svg" width="600" alt="IT Developer at PT Gobel Dharma Sarana Karya since December 2026; Mobile Developer at PT Timedoor, April to December 2026; Mobile Programmer at Bangkit Digital Gorontalo in 2025; Mobile Programmer at MDRR DPR-RI, 2024"></picture>
 </p>
